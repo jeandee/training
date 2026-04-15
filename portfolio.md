@@ -5,16 +5,33 @@ seo:
 
 # Portfolio
 
-## Cluster 1
+Updated 15 April 2026
 
-### TAEPDD411
+## Design
+
+### TAEDES411
+
+- [Training and Assessment Strategy from assessment task 3](./assessments/TAEPDD411_AT3_S10179665_Jackson.pdf)
+
+#### Reflection
+
+1. What is meant by packaging rules?
+  - Packaging rules refer to the number of units that must comprise a qualification, in particular breaking down the core and elective units. This is specific to the Australian Skills Quality Authority (ASQA).
+2. Identify the main stakeholders that you would consider when designing training?
+  - The organisation requesting the training
+  - The intended learner cohort and their core skills profile and additional requirements
+  - Any representative or subject matter expert (SME) of the industry or relevant regulatory bodies
+
+### Cluster 1
+
+#### TAEPDD411
 
 - [Professional teaching map (initial teacher readiness review)](./assessments/TAEPDD401_InitialTeacherReadinessReview_S10179665_Jackson.pdf)
 - [VET landscape activity (mind-map of how I'll teach one of my units of competency)](./assessments/Jean-Jackson-2026-02-26.pdf)
 - [Vocational competency matrix](./assessments/TAEPDD401_ProfessionalCurrencyMap_S10179665_Jackson.pdf)
 - [Professional development plan](./assessments/TAEPDD401_ProfessionalDevelopmentPlan_S10179665_Jackson.pdf)
 
-### BSBPEF301
+#### BSBPEF301
 
 - [Yearly VET study plan](./assessments/BSBPEF301_YearlyVETStudyPlan_S10179665_Jackson.xlsx)
 
