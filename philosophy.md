@@ -10,7 +10,7 @@ I was often a good tutor as a student, and when I onboard and train people at wo
 
 Pedagogy and andragogy are very interesting fields to me&mdash;after all, I had taken up education in uni, before shifting to engineering.
 
-It's also a way to upskill in my current role. I have always been in content-focussed roles (I introduce myself to people as a technical writer, as that is my bread and butter.) Taking up this qualification is part of my foray into learning content.
+It's also a way to upskill in my current role. I have always been in content-focussed roles (I introduce myself to people as a technical writer, as that is my bread and butter.) Taking up this qualification is part of my foray into learning content ~~before AI replaces my current role completely~~.
 
 ## How I'll get feedback and support during this course
 
