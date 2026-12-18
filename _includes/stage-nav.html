@@ -1,0 +1,13 @@
+{% assign stages = site.pages | where_exp: "p", "p.start" | sort: "start" %}
+{% assign last_index = stages.size | minus: 1 %}
+{% for s in stages %}{% if s.url == page.url %}{% assign here = forloop.index0 %}{% endif %}{% endfor %}
+<nav class="stage-nav" aria-label="Portfolio stages">
+  {% if here > 0 %}
+  {% assign prev_i = here | minus: 1 %}
+  <a class="prev" href="{{ stages[prev_i].url | relative_url }}"><span>Earlier</span> {{ stages[prev_i].title }}</a>
+  {% else %}<span></span>{% endif %}
+  {% if here < last_index %}
+  {% assign next_i = here | plus: 1 %}
+  <a class="next" href="{{ stages[next_i].url | relative_url }}"><span>Later</span> {{ stages[next_i].title }}</a>
+  {% endif %}
+</nav>

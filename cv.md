@@ -1,6 +1,5 @@
 ---
-seo:
-    title: CV
+title: CV
 ---
 
 # CV

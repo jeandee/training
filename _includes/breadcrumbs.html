@@ -1,0 +1,10 @@
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="{{ '/' | relative_url }}">Home</a></li>
+    {% if page.parent %}
+    {% assign parent_page = site.pages | where: "title", page.parent | first %}
+    <li><a href="{{ parent_page.url | relative_url }}">{{ page.parent }}</a></li>
+    {% endif %}
+    <li><span aria-current="page">{{ page.title }}</span></li>
+  </ol>
+</nav>
