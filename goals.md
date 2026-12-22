@@ -1,5 +1,5 @@
 ---
-Title: Goals
+title: Goals
 ---
 
 # Goals

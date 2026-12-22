@@ -1,6 +1,5 @@
 ---
-seo:
-  title: About
+title: About
 ---
 
 # About

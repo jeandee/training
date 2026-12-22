@@ -1,13 +1,13 @@
 entries:
-  - title: 'Home'
-    url: '/training'
-  - title: 'About'
-    url: './about'
-  - title: 'CV'
-    url: './cv'
-  - title: 'Goals'
-    url: './goals'
-  - title: 'Philosophy'
-    url: './philosophy'
-  - title: 'Portfolio'
-    url: './portfolio'
+  - title: Home
+    url: /
+  - title: Portfolio
+    url: /portfolio
+  - title: Philosophy
+    url: /philosophy
+  - title: Goals
+    url: /goals
+  - title: About
+    url: /about
+  - title: CV
+    url: /cv

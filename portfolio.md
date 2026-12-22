@@ -1,49 +1,33 @@
 ---
-seo:
-    title: Portfolio
+title: Portfolio
 ---
 
 # Portfolio
 
-Updated 13 August 2026
+The portfolio is in date order, oldest first, so you can follow how my practice developed from February to December 2026. Each stage is tagged with the checklist cluster it covers, so you can also jump straight to a cluster.
 
+{% assign stages = site.pages | where_exp: "p", "p.start" | sort: "start" %}
+<div class="table-wrap">
+<table>
+<caption>Portfolio stages in date order</caption>
+<thead>
+<tr><th scope="col">When</th><th scope="col">Stage</th><th scope="col">Units</th><th scope="col">Checklist cluster</th></tr>
+</thead>
+<tbody>
+{% for s in stages %}
+<tr>
+<td>{{ s.period }}</td>
+<th scope="row"><a href="{{ s.url | relative_url }}">{{ s.title }}</a></th>
+<td>{{ s.units }}</td>
+<td>{{ s.cluster | default: "Unit evidence" }}</td>
+</tr>
+{% endfor %}
+</tbody>
+</table>
+</div>
 
-## TAEDES412 TAELLN422 Designing learning
+## Also in this portfolio
 
-- [Group training and delivery plan (two units of competency)](./assessments/TAEDES412_TAELLN422_AT3_S10179665_Jackson.pdf)
-- [Session plans (two units of competency), including peer review, LLN review, and reflection](./assessments/TAEDES412_TAELLN422_AT4_S10179665_Jackson.pdf)
-- Session resources
-  - [Kahoot! slides](./assessments/TAEDES412_TAELLN422_AT5%20Kahoot%20session%20resource%20Jackson.pdf)
-  - [Session plan for the day](./assessments/TAEDES412_TAELLN422%20AT5%20session%20plan%20Jackson.pdf)
-  - [Self-assessment and reflection](./assessments/TAEDES412_TAELLN422_AT5_S10179665_Jackson.pdf)
-
-## TAEDES411 Understanding training products
-
-- [Training and Assessment Strategy from assessment task 3](./assessments/TAEPDD411_AT3_S10179665_Jackson.pdf)
-
-### Reflection
-
-1. What is meant by packaging rules?
-  - Packaging rules refer to the number of units that must comprise a qualification, in particular breaking down the core and elective units. This is specific to the Australian Skills Quality Authority (ASQA).
-2. Identify the main stakeholders that you would consider when designing training?
-  - The organisation requesting the training
-  - The intended learner cohort and their core skills profile and additional requirements
-  - Any representative or subject matter expert (SME) of the industry or relevant regulatory bodies
-
-## Cluster 1
-
-### TAEPDD411
-
-- [Professional teaching map (initial teacher readiness review)](./assessments/TAEPDD401_InitialTeacherReadinessReview_S10179665_Jackson.pdf)
-- [VET landscape activity (mind-map of how I'll teach one of my units of competency)](./assessments/Jean-Jackson-2026-02-26.pdf)
-- [Vocational competency matrix](./assessments/TAEPDD401_ProfessionalCurrencyMap_S10179665_Jackson.pdf)
-- [Professional development plan](./assessments/TAEPDD401_ProfessionalDevelopmentPlan_S10179665_Jackson.pdf)
-
-### BSBPEF301
-
-- [Yearly VET study plan](./assessments/BSBPEF301_YearlyVETStudyPlan_S10179665_Jackson.xlsx)
-
-## My teaching philosophy
-
-Namely, answers to questions prompted as part of Cluster 1 assessment task 3:
-- [Philosophy](./philosophy.md)
+- [My teaching philosophy](./philosophy), written as part of Cluster 1.
+- [My goals](./goals)
+- [About me](./about) and my [CV](./cv)

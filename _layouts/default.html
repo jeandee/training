@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title and page.url != '/' %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <a class="site-title" href="{{ '/' | relative_url }}">Jean's e-portfolio</a>
+    <nav aria-label="Main">
+      <ul>
+        {% for item in site.data.menu.entries %}
+        {% assign is_current = false %}
+        {% if item.url == '/' and page.url == '/' %}{% assign is_current = true %}
+        {% elsif item.url != '/' and page.url contains item.url %}{% assign is_current = true %}{% endif %}
+        <li><a href="{{ item.url | relative_url }}"{% if is_current %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+  </header>
+
+  {% if page.url != '/' %}
+  {% include breadcrumbs.html %}
+  {% endif %}
+
+  <main id="main">
+    {{ content }}
+    {% if page.start %}{% include stage-nav.html %}{% endif %}
+  </main>
+
+  <footer class="site-footer">
+    <p>TAE40122 Certificate IV in Training and Assessment, Box Hill Institute. Updated December 2026.</p>
+  </footer>
+</body>
+</html>
